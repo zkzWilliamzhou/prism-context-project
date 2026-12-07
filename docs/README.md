@@ -10,7 +10,6 @@
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Module map, data flow, extension points |
 | [ARCHITECTURE_REFACTOR.md](ARCHITECTURE_REFACTOR.md) | Golden-gated, behavior-preserving refactor |
 | [LIMITATIONS.md](LIMITATIONS.md) | What a green run does and does not mean |
-| [STAR_STRATEGY.md](STAR_STRATEGY.md) | Honest 105k-star distribution plan |
 | [SKILLS.md](SKILLS.md) | Installed/reconstructed skill bundle and provenance |
 
 Start with `../README.md` for the five-minute demo.

@@ -19,11 +19,6 @@ one-line edit to a nested `AGENTS.md` changed the context of 300 files. `prism`
 answers those questions deterministically, without a model, a network call, or
 an API key.
 
-> **Star ambition:** this project is deliberately shaped for the 100k+ tier:
-> one-sentence comprehension, a five-minute demo, immediate usefulness, and a
-> low-friction CI story. Stars are not a quality metric and nobody can guarantee
-> them. See [docs/STAR_STRATEGY.md](docs/STAR_STRATEGY.md) for the honest plan.
-
 ---
 
 ## 30-second demo
@@ -179,7 +174,7 @@ The short version:
 | `tests/` | 82 unit, hostile-input, golden-gate and architecture tests |
 | `tests/golden/BASELINE.json` | Byte-level behavior freeze from before the architecture refactor |
 | `examples/demo/` | A tiny broken repo that reproduces four disagreeing agents |
-| `docs/` | Ideation, prior art, plan, workflow, 10 review rounds, architecture, star strategy |
+| `docs/` | Ideation, prior art, plan, workflow, 10 review rounds, architecture |
 | `agents/` | Specialized agent contracts and the strict manager gate |
 | `skills/` | Vendored/reconstructed GitHub skills plus two project-native skills |
 
